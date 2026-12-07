@@ -1,1 +1,0 @@
-# mini-symposium-AI-protein-evolution-JOBIM2027.proginski.github.io
