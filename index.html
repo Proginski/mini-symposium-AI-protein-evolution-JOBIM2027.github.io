@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From gene birth to interactomes: how AI methods are reshaping protein evolution</title>
+<meta name="description" content="Mini-symposium @ JOBIM 2027 Bordeaux">
+<style>
+  :root {
+    --bg1: #1a1040; --bg2: #0e4d64; --accent: #6ee7b7; --accent2: #818cf8;
+    --card: #ffffff; --ink: #1f2937; --muted: #6b7280;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink); background: linear-gradient(135deg, var(--bg1) 0%, var(--bg2) 100%);
+    min-height: 100vh; line-height: 1.65;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 64px 24px 80px; }
+  .hero { text-align: center; color: #fff; margin-bottom: 48px; }
+  .hero .tag {
+    display: inline-block; padding: 6px 16px; border-radius: 999px;
+    background: rgba(255,255,255,.14); color: var(--accent);
+    font-size: .85rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .hero h1 { font-size: 2.4rem; line-height: 1.2; font-weight: 800; margin-bottom: 14px; }
+  .hero p { color: rgba(255,255,255,.75); font-size: 1.05rem; }
+  section.card {
+    background: var(--card); border-radius: 18px; padding: 36px 40px;
+    margin-bottom: 28px; box-shadow: 0 18px 40px rgba(0,0,0,.28);
+  }
+  section.card h2 {
+    font-size: 1.35rem; font-weight: 800; margin-bottom: 18px;
+    padding-bottom: 12px; border-bottom: 3px solid var(--accent); display: inline-block;
+  }
+  .pres p { margin-bottom: 14px; color: #374151; }
+  .pres p:last-child { margin-bottom: 0; }
+  ul.timeline { list-style: none; }
+  ul.timeline li {
+    display: flex; gap: 18px; padding: 12px 0; border-bottom: 1px dashed #e5e7eb; align-items: baseline;
+  }
+  ul.timeline li:last-child { border-bottom: none; }
+  .time { flex: 0 0 110px; font-weight: 700; color: var(--accent2); font-variant-numeric: tabular-nums; font-size: .95rem; }
+  .note { color: var(--muted); font-size: .85rem; font-style: italic; margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+  .speaker { border: 1px solid #e5e7eb; border-radius: 14px; padding: 18px; text-align: center; transition: transform .15s ease, box-shadow .15s ease; }
+  .speaker:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.12); }
+  .avatar {
+    width: 84px; height: 84px; border-radius: 50%; margin: 0 auto 12px;
+    background: linear-gradient(135deg, var(--accent2), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-weight: 800; font-size: 1.3rem; overflow: hidden;
+  }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .speaker h3 { font-size: 1rem; margin-bottom: 6px; }
+  .speaker p { font-size: .85rem; color: var(--muted); }
+  .fund { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px dashed #e5e7eb; }
+  .fund:last-of-type { border-bottom: none; }
+  .fund .amount { font-weight: 800; color: var(--bg2); white-space: nowrap; }
+  .org { display: flex; gap: 14px; flex-wrap: wrap; }
+  .org span { background: #eef2ff; color: var(--bg1); font-weight: 600; padding: 8px 16px; border-radius: 999px; font-size: .9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="tag" style="position: relative; display: inline-block;">
+      <img src="images/Banniere_2027_noback.png" alt="JOBIM 2027" style="height: 240px; vertical-align: middle; margin-right: 80px;">
+      <span style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-weight: bold; text-shadow: 1px 1px 2px rgba(0,0,0,0.8); font-size: 2rem;">Application<br>To be accepted</span>
+    </span>
+    <h1>From gene birth to interactomes<br>how AI methods are reshaping protein evolution</h1>
+    <p>Mini-symposium &middot; JOBIM 2027 Grenoble</p>
+  </header>
+
+  <section class="card pres">
+    <h2>Presentation</h2>
+    <p>The evolutionary signals that shape proteins are distributed across multiple contexts, from gene emergence and regulation in genomes to protein structure, function, and interaction networks. Understanding protein evolution requires access to these signals and the ability to connect them across scales.</p>
+    <p>This JOBIM mini-symposium will offer a perspective on how AI-based data and emerging biological representations can connect evolutionary signals across biological scales, highlighting their current potential to advance our understanding of protein evolution.</p>
+    <p>Artificial intelligence is making it possible to see further into the evolutionary history of proteins. First, the growing availability of sequence and structural information is expanding the range of proteins that can be studied, from the organisation of entire proteomes into domains with the Encyclopedia of Domains to the large-scale prediction of protein structures and complexes with AlphaFold-Multimer and MassiveFold. These new resources can then be exploited to detect remote homology and structural similarity beyond the traditional twilight zone, notably with Foldseek and FoldClass, revealing evolutionary relationships between proteins and domains over greater distances. Finally, these advances are already changing how protein evolution is studied by enabling the development of dedicated methods, such as Phyloformer, which directly tests evolutionary histories from sequence alignments.</p>
+    <p>AI is also making it easier to connect biological scales by integrating genomic information into the study of proteins. For instance, codon models have already shown that coding sequences contain signals that are lost when they are translated into amino-acid sequences (Outeiral and Deane, 2024). Genomic foundation models such as Evo 2 and NTv3 now aim to extend this approach to broader genomic contexts, including information about genes and their regulation. These approaches provide new ways to combine genomic, regulatory and protein-level signals when studying protein evolution.</p>
+    <p>The session will open with a keynote presentation setting out a broad vision of how AI is changing the study of protein evolution. A series of short talks will then showcase emerging research that connects evolutionary signals across biological scales, providing concrete starting points for new ideas, exchanges and debate.</p>
+  </section>
+
+  <section class="card">
+    <h2>Program</h2>
+    <p class="note">Example program.</p>
+    <ul class="timeline">
+      <li><span class="time">14:00 – 14:45</span><span>Keynote: <em>Lorem ipsum dolor sit amet, consectetur adipiscing elit</em> — Speaker 1</span></li>
+      <li><span class="time">14:45 – 15:00</span><span><em>Sed do eiusmod tempor incididunt ut labore</em> — Speaker 2</span></li>
+      <li><span class="time">15:00 – 15:15</span><span><em>Et dolore magna aliqua ut enim ad minim</em> — Speaker 3</span></li>
+      <li><span class="time">15:15 – 15:30</span><span>Coffee break (<em>pausa cafeae</em>)</span></li>
+      <li><span class="time">15:30 – 15:45</span><span><em>Quis nostrud exercitation ullamco laboris nisi</em> — Speaker 4</span></li>
+      <li><span class="time">15:45 – 16:30</span><span><em>Roundtable: <em>Sunt in culpa qui officia deserunt mollit anim id est laborum</em></span></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Prospective speakers</h2>
+    <p class="note">To be filled with the actual presenters.</p>
+    <div class="grid">
+      <div class="speaker"><div class="avatar"><img src="images/speaker1.png" alt="Speaker 1" onerror="this.remove()">S1</div><h3>Speaker 1</h3><p>Machine learning, biological sequence analysis and evolutionary inference; methods testing evolutionary histories from alignments.</p></div>
+      <div class="speaker"><div class="avatar"><img src="images/speaker2.png" alt="Speaker 2" onerror="this.remove()">S2</div><h3>Speaker 2</h3><p>Sequence-to-function models linking genomic variation, gene regulation and phenotypes.</p></div>
+      <div class="speaker"><div class="avatar"><img src="images/speaker3.png" alt="Speaker 3" onerror="this.remove()">S3</div><h3>Speaker 3</h3><p>Structural systems biology: AI-driven modeling and experimental validation of protein complexes and interaction networks.</p></div>
+      <div class="speaker"><div class="avatar"><img src="images/speaker4.png" alt="Speaker 4" onerror="this.remove()">S4</div><h3>Speaker 4</h3><p>Bioinformatics, AI and evolutionary genomics; protein diversity and functional evolution.</p></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Funding</h2>
+    <p class="note">This mini-symposium was made possible by the generous support of the following organizations.</p>
+    <div class="fund"><span>Association Exemple pour la Recherche (AER)</span><span class="amount">€15,000</span></div>
+    <div class="fund"><span>Institut Fictif de Bioinformatique (IFB-Exemple)</span><span class="amount">€8,000</span></div>
+    <div class="fund"><span>Fondation Lorem Ipsum</span><span class="amount">€5,000</span></div>
+  </section>
+
+  <section class="card">
+    <h2>Organising committee</h2>
+    <div class="org">
+      <span>Hélène BRET — Postodoctoral Researcher, MNHN, Paris</span>
+      <span>Céline BROCHIER-ARMANET — Professor at the Laboratory of Biometry and Evolutionary Biology, Claude Bernard Lyon 1 University, Lyon</span>
+      <span>Paul ROGINSKI — Postodoctoral Researcher, DEEM team, CNRS, Gif-sur-Yvette</span>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
