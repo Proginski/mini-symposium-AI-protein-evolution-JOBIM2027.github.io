@@ -77,6 +77,9 @@
   .keynote .avatar { width: 112px; height: 112px; font-size: 1.7rem; margin-bottom: 14px; border: 3px solid rgba(255,255,255,.35); }
   .keynote h3 { font-size: 1.15rem; margin-bottom: 8px; }
   .keynote p { font-size: .9rem; color: rgba(255,255,255,.82); }
+  .timeline li.keynote-slot { background: #eef2ff; border-radius: 8px; padding-left: 10px; padding-right: 10px; border-bottom: none; margin: 4px 0; }
+  .timeline li.keynote-slot .time { color: var(--bg1); }
+  .timeline li.keynote-slot span:last-child { font-weight: 700; }
 </style>
 </head>
 <body>
@@ -104,12 +107,13 @@
     <h2>Program</h2>
     <p class="note">Example program.</p>
     <ul class="timeline">
-      <li><span class="time">14:00 – 14:45</span><span>Keynote: <em>Lorem ipsum dolor sit amet, consectetur adipiscing elit</em> — Speaker 1</span></li>
-      <li><span class="time">14:45 – 15:00</span><span><em>Sed do eiusmod tempor incididunt ut labore</em> — Speaker 2</span></li>
-      <li><span class="time">15:00 – 15:15</span><span><em>Et dolore magna aliqua ut enim ad minim</em> — Speaker 3</span></li>
-      <li><span class="time">15:15 – 15:30</span><span>Coffee break (<em>pausa cafeae</em>)</span></li>
-      <li><span class="time">15:30 – 15:45</span><span><em>Quis nostrud exercitation ullamco laboris nisi</em> — Speaker 4</span></li>
-      <li><span class="time">15:45 – 16:30</span><span><em>Roundtable: <em>Sunt in culpa qui officia deserunt mollit anim id est laborum</em></span></li>
+      <li><span class="time">14:00 – 14:10</span><span>Symposium introduction — <em>Lorem ipsum dolor sit amet</em></span></li>
+      <li class="keynote-slot"><span class="time">14:10 – 14:50</span><span>Keynote 1: <em>Consectetur adipiscing elit, sed do eiusmod tempor</em></span></li>
+      <li><span class="time">14:50 – 15:05</span><span>Talk 1: <em>Incididunt ut labore et dolore magna aliqua</em> — Speaker 1</span></li>
+      <li><span class="time">15:05 – 15:20</span><span>Talk 2: <em>Ut enim ad minim veniam quis nostrud</em> — Speaker 2</span></li>
+      <li class="keynote-slot"><span class="time">15:20 – 16:00</span><span>Keynote 2: <em>Duis aute irure dolor in reprehenderit in voluptate</em></span></li>
+      <li><span class="time">16:00 – 16:15</span><span>Talk 3: <em>Excepteur sint occaecat cupidatat non proident</em> — Speaker 3</span></li>
+      <li><span class="time">16:15 – 16:30</span><span>Talk 4: <em>Sunt in culpa qui officia deserunt mollit anim</em> — Speaker 4</span></li>
     </ul>
   </section>
 
